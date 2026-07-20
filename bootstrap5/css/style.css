@@ -1,0 +1,107 @@
+ 
+
+.hero{
+    background-image: url("../images/header.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+}
+
+/* Button */
+.my-btn{
+    transition:  0.4s ;
+}
+
+.my-btn:hover{
+    background-color: #ac63af;
+    color: #fff;
+}
+
+/* Navbar */
+ 
+.nav-link:hover{
+    color: #ac63af;
+}
+
+/* Icon */
+.my-icon{
+    transform: rotate(-90deg);
+}
+
+/* Card Image */
+.card-img-top{
+    transition: transform 0.5s  ;
+
+}
+ 
+.card:hover .card-img-top{
+        transform: scale(1.1);
+ 
+}
+
+ .custom-input {
+  background-color: #1f2937; 
+  color: #fff;
+ 
+  border-radius: 10px;
+  padding: 12px;
+ 
+}
+
+.custom-input::placeholder {
+  color: #b0b3b8;
+}
+
+.custom-input:focus {
+  background-color: #1f2937;
+  color: #fff;
+ 
+ 
+}
+.footer{
+    background: linear-gradient(135deg,#8ec5fc,#e0a7ff);
+    text-align: center;
+    padding: 70px 20px;
+        margin: 0;
+}
+
+.footer p{
+    color:#333;
+}
+
+.social-icons{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.social-icons a{
+    width:65px;
+    height:65px;
+    border-radius:50%;
+    background:#000;
+    color:#fff;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    text-decoration:none;
+    font-size:28px;
+    transition:.3s;
+}
+
+.social-icons a:hover{
+    background:#fff;
+    color:#000;
+ 
+ 
+}
+/* page-colors */
+.my-form{
+    background: #494849;
+        padding-bottom: 120px;
+}
+ .my-sec2{
+    background: #f7f7ff;
+ }
